@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE LITTLE SURPRISE 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <!-- INTRO -->
+    <section id="introScreen" class="screen active">
+        <main class="welcome-card">
+            <div class="heart">💗</div>
+            <div class="small-title">JUST FOR YOU</div>
+
+            <h1>ببخشید...</h1>
+
+            <p class="message">
+                بعضی وقتا کصخل‌بازی درمیارم
+                و باعث می‌شم ناراحت یا حتی عصبی بشی.
+            </p>
+
+            <p class="question">
+                می‌شه لطفاً بازی رو شروع کنی؟
+            </p>
+
+            <p class="gift-text">
+                اگه ببری، یه جایزه خوشگل منتظرته! 🎁
+            </p>
+
+            <button id="startButton">شروع سورپرایز ✨</button>
+
+            <div class="footer">MADE WITH LOVE ♡</div>
+        </main>
+    </section>
+
+    <!-- GAME -->
+    <section id="gameScreen" class="screen">
+        <div class="game-container">
+
+            <div class="game-heading">
+                <span>💜 YOUR LITTLE CHALLENGE 💜</span>
+                <h1>جفت‌ها رو پیدا کن!</h1>
+                <p>کارت‌های مشابه رو پیدا کن تا جایزه‌ات رو بگیری.</p>
+            </div>
+
+            <div class="game-stats">
+                <div class="stat">
+                    <span>⏱️ زمان</span>
+                    <strong id="timer">90</strong>
+                </div>
+
+                <div class="stat">
+                    <span>💗 جفت‌ها</span>
+                    <strong id="matches">0 / 5</strong>
+                </div>
+
+                <div class="stat">
+                    <span>🎯 حرکت‌ها</span>
+                    <strong id="moves">0</strong>
+                </div>
+            </div>
+
+            <div id="gameBoard" class="game-board"></div>
+
+            <button id="restartButton" class="secondary-button">
+                شروع دوباره ↻
+            </button>
+        </div>
+    </section>
+
+    <!-- GAME OVER -->
+    <section id="gameOverScreen" class="screen">
+        <div class="result-card">
+            <div class="result-icon">🥺</div>
+            <h1>اوه! زمان تموم شد!</h1>
+            <p>یه بار دیگه امتحان کن، جایزه هنوز منتظرته!</p>
+            <button id="retryButton">تلاش دوباره 💗</button>
+        </div>
+    </section>
+
+    <!-- REWARD -->
+    <section id="rewardScreen" class="screen">
+        <div class="reward-container">
+
+            <div class="reward-icon">🎁</div>
+
+            <h1 class="reward-title">
+                بفرماااااااااا!
+            </h1>
+
+            <h2 class="reward-subtitle">
+                جایزههههههههه! 💗
+            </h2>
+
+            <p class="reward-message">
+                تبریک می‌گم! تو برنده شدی ❤️
+                اینم جایزه مخصوص خودت!
+            </p>
+
+            <div class="photo-gallery">
+                <img src="images/photo1.jpg" alt="عکس اول">
+                <img src="images/photo2.jpg" alt="عکس دوم">
+                <img src="images/photo3.jpg" alt="عکس سوم">
+                <img src="images/photo4.jpg" alt="عکس چهارم">
+                <img src="images/photo5.jpg" alt="عکس پنجم">
+            </div>
+
+            <p class="final-message">
+                بعضی آدما خودشون بهترین جایزه‌ان... 💕
+            </p>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
